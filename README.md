@@ -79,3 +79,6 @@ Once connected, you can query your agent using standard English:
 
 ## 📄 License
 MIT License. Feel free to modify, extend, and deploy.
+# lets do some changes inside this repo
+this is my first github repo
+
